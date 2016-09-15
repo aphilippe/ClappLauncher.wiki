@@ -1,1 +1,1 @@
-Welcome to the AppLauncher wiki!
+Welcome to the ClappLauncher wiki!
