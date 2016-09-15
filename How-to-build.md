@@ -1,1 +1,1 @@
-# How to build
+If you always want to be more than up to date you will have to build it from sources.
